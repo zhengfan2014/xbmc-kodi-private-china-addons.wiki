@@ -9,3 +9,7 @@
 * jsososo插件
   * 获取并设置网易云 MUSIC_U
   * 获取并设置QQ音乐cookies
+### 插件开发
+* bangumi/cine插件
+* vid插件
+* reallive插件
