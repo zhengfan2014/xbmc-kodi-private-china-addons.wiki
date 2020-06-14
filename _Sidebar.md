@@ -24,7 +24,7 @@
     * [unix_to_data()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#unix_to_data)
 * **cine插件**
   * [快速适配支持maccms采集的网站](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/cine%E6%8F%92%E4%BB%B6---%E5%BF%AB%E9%80%9F%E9%80%82%E9%85%8D%E6%94%AF%E6%8C%81maccms%E9%87%87%E9%9B%86%E7%9A%84%E7%BD%91%E7%AB%99)
-    * [get_maccms_xxx(api,url,keyword,page,banid,debug)](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/cine%E6%8F%92%E4%BB%B6---%E5%BF%AB%E9%80%9F%E9%80%82%E9%85%8D%E6%94%AF%E6%8C%81maccms%E9%87%87%E9%9B%86%E7%9A%84%E7%BD%91%E7%AB%99#get_categories函数中注册)
+    * [get_maccms_xxx(api,url,keyword,page,banid,debug)](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/cine%E6%8F%92%E4%BB%B6---%E5%BF%AB%E9%80%9F%E9%80%82%E9%85%8D%E6%94%AF%E6%8C%81maccms%E9%87%87%E9%9B%86%E7%9A%84%E7%BD%91%E7%AB%99#get_maccms_xxxapiurlkeywordpagebaniddebug)
     * [快速适配采集站示例](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/cine%E6%8F%92%E4%BB%B6---%E5%BF%AB%E9%80%9F%E9%80%82%E9%85%8D%E6%94%AF%E6%8C%81maccms%E9%87%87%E9%9B%86%E7%9A%84%E7%BD%91%E7%AB%99#快速适配采集站示例)
 * **vid插件**
 * **reallive插件**
