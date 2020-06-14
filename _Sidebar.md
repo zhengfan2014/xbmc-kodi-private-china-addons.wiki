@@ -33,4 +33,4 @@
 
 
 
-[开发文档（通用）]:https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89
+# [回到wiki首页](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki)
