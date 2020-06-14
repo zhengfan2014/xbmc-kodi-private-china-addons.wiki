@@ -8,3 +8,9 @@
 ![](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/blob/master/img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE(77).png)
 ### 在弹出的窗口中，选择Arial based，如图所示
 ![](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/blob/master/img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE(78).png)
+### 然后选择Regional - Language
+![](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/blob/master/img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE(80).png)
+### 选择Chinese(Simple)
+![](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/blob/master/img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE(81).png)
+### 完成效果
+![](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/blob/master/img/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE(82).png)
