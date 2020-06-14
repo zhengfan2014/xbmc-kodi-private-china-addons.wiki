@@ -3,14 +3,14 @@
 * 安装插件
 * 中文乱码解决方法
 ### 插件使用
-* bilibili插件
+* **bilibili插件**
   * 获取并设置sessdata
   * 获取并设置uid
-* jsososo插件
+* **jsososo插件**
   * 获取并设置网易云 MUSIC_U
   * 获取并设置QQ音乐cookies
 ### 插件开发
-* bangumi/cine插件
+* **bangumi/cine插件**
   * [开发文档（通用）](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89)
     * [get_categories()函数中“注册”](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_categories函数中注册)
     * [创建所需函数](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#创建所需函数)
@@ -22,10 +22,10 @@
     * [get_html()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_html)
     * [post_html()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#post_html)
     * [unix_to_data()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#unix_to_data)
-* cine插件
+* **cine插件**
   * 快速适配支持maccms采集的网站
-* vid插件
-* reallive插件
+* **vid插件**
+* **reallive插件**
 
 
 
