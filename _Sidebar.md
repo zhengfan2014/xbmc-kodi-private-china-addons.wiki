@@ -33,4 +33,4 @@
 
 
 
-# [回到wiki首页](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki)
+[🏚回到wiki首页](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki)
