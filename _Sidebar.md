@@ -11,5 +11,9 @@
   * 获取并设置QQ音乐cookies
 ### 插件开发
 * bangumi/cine插件
+  * 开发文档（通用）
+  * 内置函数（通用）
+* cine插件
+  * 快速适配支持maccms采集的网站
 * vid插件
 * reallive插件
