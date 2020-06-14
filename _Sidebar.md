@@ -19,6 +19,9 @@
     * [get_xxx_source(url) 函数](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_xxx_sourceurl-函数)
     * [get_xxx_mp4(url) 函数](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_xxx_mp4url-函数)
   * [内置函数（通用）](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89)
+    * [get_html()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_html)
+    * [post_html()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#post_html)
+    * [unix_to_data()](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6---%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#unix_to_data)
 * cine插件
   * 快速适配支持maccms采集的网站
 * vid插件
