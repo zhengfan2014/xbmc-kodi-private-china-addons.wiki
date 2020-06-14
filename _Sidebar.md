@@ -3,6 +3,8 @@
 * 安装插件
 * 中文乱码解决方法
 ### 插件使用
+* **bangumi插件**
+* **cine插件**
 * **bilibili插件**
   * 获取并设置sessdata
   * 获取并设置uid
