@@ -1,1 +1,24 @@
-施工中。。。
+# 施工中。。。
+
+***
+
+## 目录
+### kodi常见问题
+* [设置中文](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/kodi%E8%AE%BE%E7%BD%AE%E4%B8%AD%E6%96%87)
+* 安装插件
+* 中文乱码解决方法
+### 插件使用
+* bilibili插件
+  * 获取并设置sessdata
+  * 获取并设置uid
+* jsososo插件
+  * 获取并设置网易云 MUSIC_U
+  * 获取并设置QQ音乐cookies
+### 插件开发
+* bangumi/cine插件
+  * [开发文档（通用）](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89)
+  * 内置函数（通用）
+* cine插件
+  * 快速适配支持maccms采集的网站
+* vid插件
+* reallive插件
