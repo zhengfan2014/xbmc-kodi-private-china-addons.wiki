@@ -12,6 +12,10 @@
   * 获取并设置网易云 MUSIC_U
   * 获取并设置QQ音乐cookies
 ### 插件开发
+* **开发常见问题**
+  * [开发kodi插件用什么软件(编辑器)好?](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/%E5%BC%80%E5%8F%91kodi%E6%8F%92%E4%BB%B6%E7%94%A8%E4%BB%80%E4%B9%88%E8%BD%AF%E4%BB%B6(%E7%BC%96%E8%BE%91%E5%99%A8)%E5%A5%BD%3F)
+  * [如何边运行边调试kodi插件？](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/%E5%A6%82%E4%BD%95%E8%BE%B9%E8%BF%90%E8%A1%8C%E8%BE%B9%E8%B0%83%E8%AF%95kodi%E6%8F%92%E4%BB%B6%EF%BC%9F)
+  * [我修改了插件,怎么打包回去?](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/%E6%88%91%E4%BF%AE%E6%94%B9%E4%BA%86%E6%8F%92%E4%BB%B6,%E6%80%8E%E4%B9%88%E6%89%93%E5%8C%85%E5%9B%9E%E5%8E%BB%3F)
 * **bangumi/cine插件**
   * [开发文档（通用）](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89)
     * [get_categories()函数中“注册”](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/bangumi-cine%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89#get_categories函数中注册)
@@ -30,6 +34,3 @@
     * [快速适配采集站示例](https://github.com/zhengfan2014/xbmc-kodi-private-china-addons/wiki/cine%E6%8F%92%E4%BB%B6---%E5%BF%AB%E9%80%9F%E9%80%82%E9%85%8D%E6%94%AF%E6%8C%81maccms%E9%87%87%E9%9B%86%E7%9A%84%E7%BD%91%E7%AB%99#快速适配采集站示例)
 * **vid插件**
 * **reallive插件**
-
-
-
